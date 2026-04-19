@@ -1,0 +1,14 @@
+Reference,Qty,Value,Footprint,Datasheet
+C1,1,1000uF,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,~
+D1,1,1N4744A,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,https://u.pcloud.link/publink/show?code=XZd0Yk0ZxmiiBexVgCfFyRxeJEUFHYr4m81V
+J1,1,VCC,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",~
+J2,1,ESC_POWER,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",~
+J3,1,DC_Stepdown_20A,TerminalBlock:TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal,~
+"J4,J5,J6,J7",4,Conn_01x03_Pin,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,~
+J8,1,powerbank,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",~
+J9,1,ESC_SIGNAL,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,~
+Q1,1,IRF4905,Package_TO_SOT_THT:TO-220-3_Vertical,https://u.pcloud.link/publink/show?code=XZiUC00Z4aWVtKoiAeYsOIgmSmQuMBO9uxu7
+R1,1,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,~
+"R2,R3",2,4.7k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,~
+U1,1,ESP32 CP2102,ESP32-S-38pin:ESP32-S-38-pin-WiFi-CP2102-female-pins,https://www.ram-e-shop.com/ar/shop/kit-esp32-esp32s-38pin-esp-32s-38pin-development-board-wifi-bluetooth-with-new-cp2102-chip-9279
+U2,1,MPU-6050,Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm,https://u.pcloud.link/publink/show?code=XZQN7X0ZYPwVdTQFgN49RQveN8Dfwu3nQy3y

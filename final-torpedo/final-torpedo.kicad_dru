@@ -1,0 +1,17 @@
+(version 1)
+
+# 1. Allow smaller clearance between items belonging to sensor nets
+(rule "Sensor Clearance Exception"
+    (constraint clearance (min 0.2mm))
+    (condition "A.NetName == 'sda' || A.NetName == 'scl' || A.NetName == '3V3' || B.NetName == 'sda' || B.NetName == 'scl' || B.NetName == '3V3'"))
+
+# 2. Allow pads themselves to be close (for the MPU6050 and ESP32 footprints)
+(rule "Footprint Pad Clearance"
+    (constraint clearance (min 0.15mm))
+    (condition "A.type == 'pad' && B.type == 'pad'"))
+
+# 3. Allow specific tracks to be thin
+(rule "Sensor Track Width"
+    (constraint track_width (min 0.2mm))
+    (condition "A.NetName == 'sda' || A.NetName == 'scl' || A.NetName == '3V3'"))
+
